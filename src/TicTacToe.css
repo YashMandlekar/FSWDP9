@@ -1,0 +1,29 @@
+.game {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 80px);
+  gap: 5px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.board button {
+  width: 80px;
+  height: 80px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.status {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.reset {
+  padding: 10px 20px;
+  cursor: pointer;
+}
